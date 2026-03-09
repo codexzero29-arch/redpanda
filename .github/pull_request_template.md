@@ -17,13 +17,13 @@ If this PR is a backport, link to the original with `Backport of PR`, e.g.
 
 <!-- Checking at least one of the checkboxes is REQUIRED if this PR is not a backport. -->
 
-- [ ] none - not a bug fix
-- [ ] none - this is a backport
-- [ ] none - issue does not exist in previous branches
-- [ ] none - papercut/not impactful enough to backport
-- [ ] v25.3.x
-- [ ] v25.2.x
-- [ ] v25.1.x
+- [X] none - not a bug fix
+- [X] none - this is a backport
+- [X] none - issue does not exist in previous branches
+- [X] none - papercut/not impactful enough to backport
+- [X] v25.3.x
+- [X] v25.2.x
+- [X] v25.1.x
 
 ## Release Notes
 
