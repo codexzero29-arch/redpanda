@@ -26,7 +26,7 @@ setup(
         "psutil==5.9.0",
         "numpy==1.26.4",
         "pygal==3.0.5",
-        "pytest==7.1.2",
+        "pytest==9.0.3",
         "jump-consistent-hash==3.2.0",
         "azure-storage-blob==12.14.1",
         "kafkatest@git+https://github.com/apache/kafka.git@b3939f7901470048a70ee7cbaaa587f32cfac50e#egg=kafkatest&subdirectory=tests",
