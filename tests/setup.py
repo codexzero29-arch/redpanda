@@ -14,7 +14,7 @@ setup(
     install_requires=[
         "ducktape@git+https://github.com/redpanda-data/ducktape.git@c3266e0740781cb26b56e74715c0da48ad59c6c7",
         "prometheus-client==0.9.0",
-        "kafka-python==2.0.6",
+        "kafka-python==2.3.2",
         "crc32c==2.2",
         "confluent-kafka==2.6.1",
         "types-confluent-kafka==1.4.0",
