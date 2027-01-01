@@ -1,8 +1,6 @@
 module github.com/redpanda-data/redpanda/tests/go/kgo-verifier
 
-go 1.24.0
-
-toolchain go1.24.7
+go 1.25.0
 
 require (
 	github.com/google/uuid v1.6.0
@@ -13,7 +11,7 @@ require (
 	github.com/twmb/franz-go/pkg/kadm v1.17.1
 	github.com/twmb/franz-go/pkg/kmsg v1.12.0
 	github.com/vectorizedio/redpanda/src/go/rpk v0.0.0-20211217123319-86af7226d9f0
-	golang.org/x/sync v0.18.0
+	golang.org/x/sync v0.21.0
 	golang.org/x/time v0.9.0
 )
 
@@ -39,7 +37,7 @@ require (
 	github.com/twmb/tlscfg v1.2.0 // indirect
 	golang.org/x/crypto v0.45.0 // indirect
 	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.51.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
